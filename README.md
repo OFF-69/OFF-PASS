@@ -4,6 +4,10 @@ A beginner-friendly, browser-based cybersecurity awareness project. SecureCheck 
 
 > Never enter a real, current, or reused password. This is an educational demonstration, not a professional password-strength guarantee.
 
+## Screenshots
+
+The repository includes the source interface; rendered UI previews and the four-page PDF report are included in the submission ZIP prepared alongside this repository. Capture real browser screenshots after running the local checks if runtime evidence is required.
+
 ## Features
 - Local password sample analysis in the current browser tab.
 - Length and character-type checks (uppercase, lowercase, digits, symbols).
