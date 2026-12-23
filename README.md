@@ -22,7 +22,7 @@ No build step or package installation is required. Extract the repository and op
 
 Alternatively, run `python -m http.server 8000` in the project directory and visit `http://localhost:8000`.
 
-To run the automated analysis tests with Node.js 18+: `node --test tests/analyzer.test.js`.
+To run the automated analysis tests with Node.js 18+: `node --test tests/*.test.js`.
 
 ## Classification rules
 | Category | Rule |
