@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Local-only password safety awareness exercise.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>SecureCheck | SkillOrbit Cybersecurity Awareness Tool</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#top"><span class="mark">盾</span><span><b>SECURECHECK</b><small>SKILLORBIT CYBERSECURITY LAB</small></span></a><span class="local">● LOCAL ANALYSIS</span></header>
+<main id="top" class="shell">
+<section class="hero"><p class="eyebrow">PASSWORD SAFETY AWARENESS</p><h1>Make every password<br><em>count.</em></h1><p class="lead">Check the basic characteristics of a fictional sample password and learn habits that make your accounts safer.</p><p class="notice">ⓘ Use a made-up sample only. Never enter a real or reused password.</p></section>
+<section class="workspace">
+<article class="panel">
+<div class="kicker">01 / ANALYZER</div><h2>Password strength check</h2><p class="muted">Enter a sample password to see its characteristics.</p>
+<form id="password-form" autocomplete="off"><label for="password-input">SAMPLE PASSWORD</label><div class="input-row"><input id="password-input" type="password" placeholder="Type a fictional sample..." autocomplete="off" autocapitalize="off" spellcheck="false"><button id="toggle-visibility" type="button" aria-label="Show sample password">Show</button></div><div class="meta"><span>Processed in this browser tab only.</span><span id="character-count">0 characters</span></div><p id="input-error" class="error" role="alert" hidden></p><div class="actions"><button class="primary" type="submit">Analyze sample →</button><button class="secondary" id="clear-button" type="button">Clear</button></div></form>
+<div class="privacy"><b>✓ Privacy by design</b><span>No network requests. No password storage. No logging.</span></div>
+</article>
+<article class="panel result" aria-live="polite"><div class="kicker">02 / RESULTS</div><h2>Security assessment</h2><p id="result-subtitle" class="muted">Your analysis will appear here.</p><span class="status" id="result-status">AWAITING INPUT</span>
+<div id="empty-state" class="empty"><div class="shield">◇</div><b>Ready when you are</b><p>Run an analysis to view the category, checks and practical recommendations.</p></div>
+<div id="analysis-content" hidden><div class="strength"><div><small>ESTIMATED CATEGORY</small><h3 id="strength-word">Moderate</h3></div><div class="score"><b id="score-value">0</b><small>/100</small></div></div><div class="track"><div id="strength-meter"></div></div><p id="strength-description" class="muted"></p><hr><div class="meta"><b>CHARACTER CHECKS</b><span id="checks-summary"></span></div><div id="check-grid" class="checks"></div><hr><b class="kicker">RECOMMENDED NEXT STEPS</b><ul id="recommendation-list"></ul></div>
+</article>
+</section>
+<section class="tips"><div><p class="kicker">03 / SECURITY AWARENESS</p><h2>Small habits.<br><em>Stronger security.</em></h2><p class="muted">Password safety is more than character variety. Build habits that protect your accounts.</p></div><div class="tip-grid">
+<article><small>01</small><h3>Use long passphrases</h3><p>Choose a long, memorable combination of unrelated words.</p></article>
+<article><small>02</small><h3>Keep passwords unique</h3><p>Use a different password for every account.</p></article>
+<article><small>03</small><h3>Enable MFA</h3><p>Turn on multi-factor authentication wherever available.</p></article>
+<article><small>04</small><h3>Avoid personal details</h3><p>Do not use names, birthdays, or discoverable details.</p></article>
+<article><small>05</small><h3>Use a password manager</h3><p>Use a reputable manager to create and manage unique passwords.</p></article>
+<article><small>06</small><h3>Never share passwords</h3><p>Keep passwords private and watch for phishing requests.</p></article>
+<article><small>07</small><h3>Act on security alerts</h3><p>Change a password when it is known or suspected to be exposed.</p></article>
+</div></section>
+<aside class="method"><b>About this estimate</b><p>This beginner exercise checks length and uppercase, lowercase, number and symbol categories. Its result is an educational estimate, not a guarantee. It does not check breached-password databases or predict resistance to every attack.</p></aside>
+</main>
+<footer>SECURECHECK · SKILLORBIT MINOR PROJECT <span>CLIENT-SIDE DEMONSTRATION · NO DATA COLLECTION</span></footer>
+</body></html>
